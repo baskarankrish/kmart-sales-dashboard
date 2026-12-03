@@ -4,6 +4,10 @@
 
 An Excel-based retail sales dashboard designed to present sales performance through clear, interactive visualisations.
 
+## Dashboard Preview
+
+![Kmart Sales Dashboard](dashboard.webp)
+
 ## Project Objectives
 
 - Explore retail sales performance across business dimensions.
