@@ -18,8 +18,8 @@ An Excel-based retail sales dashboard designed to present sales performance thro
 
 ## Project File
 
-The Excel workbook contains the sales data, supporting analysis and dashboard. The workbook will be added to this repository separately.
+The Excel workbook contains the sales data, supporting analysis and dashboard. [Download the Excel workbook](KMART%20-%20Sales%20Dashboard%20-%20Final%20Solution.xlsx).
 
 ## How to Use
 
-Once the workbook is uploaded, download it and open it in Microsoft Excel. Navigate to the dashboard worksheet to explore the report.
+Download the workbook and open it in Microsoft Excel. Navigate to the dashboard worksheet to explore the report.
